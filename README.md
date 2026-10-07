@@ -61,7 +61,7 @@ That one seat covers five kinds of work: client engagements scoped, built and ha
 - Diagnosed why a bank kept rejecting a client's patient-refund files and got 284 stranded refunds processed and paid, five days after first seeing the system
 - Took over a client's decade-old production CRM from its departing in-house engineer and became its only developer across three engagements, adding source control, automated deployment and its first system documentation
 - Reconstructed three undocumented inherited client systems into read-only knowledge vaults in eight days, 359 notes with refresh pipelines and redaction gates
-- Forked an open-source ConnectWise MCP server and added per-member impersonation, Key Vault key storage and per-call auditing, live for the whole company in three days
+- Forked an open-source ConnectWise MCP server and added per-member impersonation, Key Vault storage and per-call auditing, deployed as the Claude.ai organisation connector in three days
 
 **Agents and applied AI**
 
@@ -73,7 +73,7 @@ That one seat covers five kinds of work: client engagements scoped, built and ha
 **Platform and scale**
 
 - Proposed, built and operate the Azure automation platform every internal AI and integration system runs on, five production systems on a single 2 vCPU virtual machine
-- Grew two tenant reports into a 26-job Container Apps monitoring platform across 55 customer tenants, declared in Bicep
+- Grew two tenant reports into a 26-job Container Apps monitoring platform across 55 tenants, declared in Bicep
 - Moved 83,722 Jira issues in one production cutover into a 2,000-seat enterprise tenant
 - Migrated 133,331 Jira issues in 24 mapped batches after the vendor's own supported tool proved unusable
 - Migrated 25,790 Confluence objects across 132 spaces with zero loss in the vendor's own report, followed by three weeks of remediation
