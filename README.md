@@ -1,118 +1,92 @@
 <h1 align="center">Luis Daniel Pambid</h1>
 
-<p align="center">Forward Deployed Engineer | Software Engineer | AI and Automation Engineer</p>
-
-###
+<p align="center">Forward Deployed Engineer | Software, Automation and AI</p>
 
 <div align="center">
-  <a href="https://linkedin.com/in/pambidluis" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.upwork.com/freelancers/luispambid" target="_blank">
-    <img src="https://d1eipm3vz40hy0.cloudfront.net/images/Customer+Stories+/Upwork/upwork_logo.png" height="25" alt="upwork logo"  />
-  </a>
+  <a href="https://linkedin.com/in/pambidluis" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="25" alt="LinkedIn" /></a>
+  <a href="https://danieluisph.web.app" target="_blank"><img src="https://img.shields.io/badge/Portfolio-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" height="25" alt="Portfolio" /></a>
+  <a href="https://www.upwork.com/freelancers/luispambid" target="_blank"><img src="https://img.shields.io/badge/Upwork-14A800?style=for-the-badge&logo=upwork&logoColor=white" height="25" alt="Upwork" /></a>
+  <a href="mailto:luispambid@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="25" alt="Email" /></a>
 </div>
 
 ###
 
-<h3 align="left">About Me</h3>
+### Hi, I'm Luis
 
-###
+I'm a forward deployed engineer, and I love solving business problems. I work inside the business, next to the people who use the systems, and I try to make hard operational work easy with software, automation and AI.
 
-<p align="justify">
-I am a forward deployed engineer: I solve complex business problems from inside the business. Six years in production software and automation, based in the Philippines and working remotely on US Pacific hours. For the last two years I have been a software and automation engineer for a US managed service provider, delivering across 22 projects for 45 client organisations. There I built the automation platform on Azure, the applied LLM systems that run on it, and the AI-assisted development practice the engineering team now builds with.
-</p>
+I've spent six years building production software and automation. Since 2024 I've been a software and automation engineer for a US managed service provider, working from the Philippines on US Pacific hours, across 22 projects for 45 client organizations. There I built our automation platform on Azure, the applied LLM systems that run on it, and the AI-assisted development practice our engineering team now builds with.
 
-<p align="justify">
-That one seat covers five kinds of work: client engagements scoped, built and handed over end to end; internal platform and cloud engineering on Azure; identity and access across Microsoft 365 and Entra; data pipelines and reporting; and applied AI on top of all of it. About as much of what I touch is inherited as green-field, so a lot of the job is taking over a system I did not build, learning it, and leaving it documented and deployable. I also founded and ran a registered Philippine software studio, where I held the stack, hiring, rate and delivery decisions. Before software I spent more than three years in enterprise networks and telecom cloud core, which is where the automation habit started. That is background now rather than the pitch, though change control against a live production estate is a skill that never stopped paying. Most of what I ship lives in private client and company repositories, so this account is not a representative sample of my current work, and I am happy to walk through it in a call.
-</p>
+A lot of my work is inherited: systems someone else built, often undocumented, that have to stay up while I change them. I enjoy that part. I learn the system, keep shipping into it, and leave it documented and easy to deploy for whoever comes next. Before software I spent more than three years in enterprise networks and telecom cloud, which is where my automation habit started, and I founded and ran a small registered software studio in the Philippines.
 
-###
+Most of what I build lives in private company and client repositories, so the public projects here are older personal and academic work. I'm always happy to walk through recent work on a call.
 
-<h3 align="left">What I'm Looking For</h3>
+### What I'm looking for
 
-###
+I'm open to remote senior, solutions, implementation and forward deployed engineering roles, and to lead or manager roles. I also work with one or two long-term clients at a time on the Microsoft stack. My favourite kind of day starts with an unfamiliar system and a real problem attached to it.
 
-<p align="left">Forward deployed engineering, software engineering and AI engineering roles, plus one or two long-term clients at a time on the Microsoft stack. What I enjoy most is being dropped in front of an unfamiliar system with a real problem attached to it.</p>
+### What I like working on
 
-###
+- Picking up undocumented production systems, learning them and keeping them shipping
+- Applied LLM systems: tool-calling agents, MCP servers, structured extraction and RAG
+- Workflow automation and integration with n8n, Power Automate, REST APIs and webhooks
+- Azure platform engineering with Container Apps, Functions, Static Web Apps, Key Vault and Bicep
+- Microsoft 365 and Entra ID automation, plus Intune packaging and reporting
+- Full-stack apps in React, Next.js and TypeScript, plus Electron desktop and mobile
+- Data pipelines and reporting, and Raspberry Pi devices with on-device computer vision
 
-<h3 align="left">What I Build</h3>
+### Selected work
 
-###
+**Picking up systems someone else built**
 
-- Takeovers of undocumented production systems: read the estate, document it, keep shipping into it
-- Applied LLM systems: tool-calling agents, MCP servers, structured extraction at volume, RAG
-- Workflow automation and systems integration (n8n, Power Automate, REST APIs, webhooks)
-- Azure platform engineering: Container Apps, Functions, Static Web Apps, Key Vault, Bicep
-- Microsoft 365 and Entra ID administration and security automation, plus Intune packaging and reporting
-- Full-stack web apps in React, Next.js and TypeScript, plus Electron desktop and mobile
-- Data pipelines, reporting, and Azure DevOps repos, pipelines and boards
-- Embedded and IoT on Raspberry Pi, with on-device computer vision
-
-###
-
-<h3 align="left">Selected Work</h3>
-
-###
-
-**Dropped into someone else's system**
-
-- Diagnosed why a bank kept rejecting a client's patient-refund files and got 284 stranded refunds processed and paid, five days after first seeing the system
-- Took over a client's decade-old production CRM from its departing in-house engineer and became its only developer across three engagements, adding source control, automated deployment and its first system documentation
-- Reconstructed three undocumented inherited client systems into read-only knowledge vaults in eight days, 359 notes with refresh pipelines and redaction gates
-- Forked an open-source ConnectWise MCP server and added per-member impersonation, Key Vault storage and per-call auditing, deployed as the Claude.ai organisation connector in three days
+- Worked out why a bank kept rejecting a client's refund files and got 284 stranded refunds processed and paid, five days after I first saw the system
+- Took over a client's decade-old production CRM when its in-house engineer moved on, became its only developer across three engagements, and gave it source control, automated deployment and its first system documentation
+- Turned three undocumented inherited client systems into read-only knowledge vaults in eight days: 359 notes, with refresh pipelines and redaction gates
+- Ran my lanes of a team Microsoft 365 tenant merge after an acquisition, including the overnight identity cutover that hard-matched 144 accounts
 
 **Agents and applied AI**
 
-- Shipped an internal Teams AI assistant as a hierarchical tool-calling agent over twelve registered tool workflows, 126 sessions across 269 days
-- Built and operate AI ticket intelligence over a live PSA, 2.1 million ticket events handled, calling the model only where a ticket materially changed
-- Built a customer-sentiment alerting loop that gets negative tickets escalated early, answered 108 times by the service desk across 761 notification runs
-- Introduced AI-assisted development to the engineering team unprompted and grew the practice from one seat to 22 active members
+- Shipped an internal Teams AI assistant, a tool-calling agent over twelve tool workflows, used in 126 sessions across 269 days
+- Built AI ticket intelligence on our live PSA that calls the model only when a ticket really changes, across 2.1 million ticket events
+- Designed a customer-sentiment alert loop so unhappy customers reach a manager early; the service desk has answered it 108 times across 761 runs
+- Forked an open-source ConnectWise MCP server, added per-member impersonation, Key Vault storage and per-call auditing, and deployed it as the Claude.ai organisation connector in three days
+- Brought Claude and AI-assisted development to our engineering team on my own initiative and built the method we work with, which grew from one seat to 22 active members
 
-**Platform and scale**
+**Platforms and migrations**
 
-- Proposed, built and operate the Azure automation platform every internal AI and integration system runs on, five production systems on a single 2 vCPU virtual machine
-- Grew two tenant reports into a 26-job Container Apps monitoring platform across 55 tenants, declared in Bicep
+- Proposed and built the Azure automation platform our internal AI and integration systems run on: five production systems on one 2 vCPU virtual machine
+- Grew two tenant reports into a 26-job Container Apps monitoring platform across 55 Microsoft 365 tenants, declared in Bicep
 - Moved 83,722 Jira issues in one production cutover into a 2,000-seat enterprise tenant
-- Migrated 133,331 Jira issues in 24 mapped batches after the vendor's own supported tool proved unusable
-- Migrated 25,790 Confluence objects across 132 spaces with zero loss in the vendor's own report, followed by three weeks of remediation
+- Built a manual migration path for 133,331 Jira issues, imported in 24 mapped batches, when the vendor's supported tool proved unusable
+- Migrated 25,790 Confluence objects across 132 spaces, followed by three weeks of remediation
+- Shipped six internal React apps and one client platform on a shared Azure Static Web Apps and Functions template in six months
+- Delivered a client's Raspberry Pi fleet management system solo in 149.5 hours: a Power Apps and Dataverse console over live device telemetry, with the hardware bring-up and operator training alongside it
 
-**Delivery record**
-
-- Shipped six internal React applications and one client platform on a single Azure Static Web Apps and Functions template in six months
-- Delivered a client's Raspberry Pi fleet management system solo in 149.5 hours across 21 tickets, a Power Apps and Dataverse console over live device telemetry, with the hardware bring-up and the operator training alongside it
-- Logged about 1,310 hours across 45 client organisations and 22 projects since 2024
-
-###
-
-<h3 align="left">Languages and Tools</h3>
-
-###
+### Languages and tools
 
 **Languages**
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge)
 ![Bash](https://img.shields.io/badge/bash-4EAA25.svg?style=for-the-badge&logo=gnubash&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
+![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge)
 ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%23025E8C.svg?style=for-the-badge&logoColor=white)
-![Power Fx](https://img.shields.io/badge/Power_Fx-742774?style=for-the-badge&logoColor=white)
+![SQL](https://img.shields.io/badge/sql-%23025E8C.svg?style=for-the-badge)
+![Power Fx](https://img.shields.io/badge/Power_Fx-742774?style=for-the-badge)
 
-**AI and Data**
+**AI and data**
 
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge)
 ![Model Context Protocol](https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 
-**Web, App and Desktop**
+**Web, app and desktop**
 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
@@ -133,64 +107,56 @@ That one seat covers five kinds of work: client engagements scoped, built and ha
 
 **Cloud, Microsoft and DevOps**
 
-![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD?style=for-the-badge&logoColor=white)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge&logoColor=white)
-![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge&logoColor=white)
-![Intune](https://img.shields.io/badge/Intune-00A4EF?style=for-the-badge&logoColor=white)
-![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0F6CBD?style=for-the-badge&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logoColor=white)
-![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=for-the-badge)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge)
+![Azure Functions](https://img.shields.io/badge/Azure_Functions-0062AD?style=for-the-badge)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=for-the-badge)
+![Entra ID](https://img.shields.io/badge/Entra_ID-0078D4?style=for-the-badge)
+![Intune](https://img.shields.io/badge/Intune-00A4EF?style=for-the-badge)
+![Microsoft Graph](https://img.shields.io/badge/Microsoft_Graph-0F6CBD?style=for-the-badge)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge)
+![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![Coolify](https://img.shields.io/badge/Coolify-6B16ED?style=for-the-badge&logo=coolify&logoColor=white)
 ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**Data Stores**
+**Data stores**
 
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![pgvector](https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Dataverse](https://img.shields.io/badge/Dataverse-0F6CBD?style=for-the-badge&logoColor=white)
+![Dataverse](https://img.shields.io/badge/Dataverse-0F6CBD?style=for-the-badge)
 
-**Automation, Integration and Ops**
+**Automation, integration and ops**
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![ConnectWise](https://img.shields.io/badge/ConnectWise_PSA-6F2C91?style=for-the-badge&logoColor=white)
-![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge&logoColor=white)
-![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=for-the-badge&logoColor=white)
+![ConnectWise](https://img.shields.io/badge/ConnectWise_PSA-6F2C91?style=for-the-badge)
+![Zabbix](https://img.shields.io/badge/Zabbix-D40000?style=for-the-badge)
+![Microsoft Teams](https://img.shields.io/badge/Microsoft_Teams-6264A7?style=for-the-badge)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Confluence](https://img.shields.io/badge/confluence-%23172BF4.svg?style=for-the-badge&logo=confluence&logoColor=white)
 
-**Systems and Hardware**
+**Systems and hardware**
 
 ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=for-the-badge&logo=Raspberry-Pi)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge)
 
-###
+### Licences, certifications and education
 
-<h3 align="left">Certifications and Licences</h3>
+- Licensed Electronics Engineer, Professional Regulation Commission, Philippines (2022)
+- Licensed Electronics Technician, Professional Regulation Commission, Philippines (2022)
+- CCNP Enterprise, Cisco (2023, expired November 2026)
+- BS Electronics Engineering, Advanced Internet Protocol Networking, Mapúa University (2015 to 2020)
 
-###
+### Say hello
 
-- **Licensed Electronics Engineer** and **Licensed Electronics Technician**, Professional Regulation Commission, Philippines (2022)
-- **CCNP Enterprise**, Cisco (2023)
-- **Cisco Certified Specialist, Enterprise Core**, Cisco (2023)
-- **Cisco Certified Specialist, Enterprise SD-WAN Implementation**, Cisco (2023)
-- **BS Electronics Engineering**, Advanced Internet Protocol Networking, Mapúa University (2015 to 2020)
+I'd be glad to hear from you, whether it's about a role, a project or a system that's giving you trouble.
 
-###
-
-<h3 align="left">Contact Me</h3>
-
-###
-
-<ul>
-  <li>Email: <a href="mailto:luispambid@gmail.com">luispambid@gmail.com</a></li>
-  <li>LinkedIn: <a href="https://linkedin.com/in/pambidluis">linkedin.com/in/pambidluis</a></li>
-</ul>
+- Email: [luispambid@gmail.com](mailto:luispambid@gmail.com)
+- LinkedIn: [linkedin.com/in/pambidluis](https://linkedin.com/in/pambidluis)
+- Portfolio: [danieluisph.web.app](https://danieluisph.web.app)
