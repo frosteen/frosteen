@@ -27,7 +27,7 @@ I like to own the whole loop. After discovery I plan the architecture and choose
 
 AI does more of the building now, and I orchestrate AI agents to deliver what the customer needs. I keep the parts I believe should stay human: the critical thinking, the decisions and the direction, and checking the work before anything moves. In my lanes of a team tenant merge after an acquisition, read-only agents checked every change first, and I approved and ran each one myself.
 
-I also care about explaining the technology, so the people who rely on it understand it well enough to make their own decisions. When I write a scope of work, I name each phase for what it does for the business and describe it in a sentence written for the client. A colleague wrote that I translate "complex technical systems into simple, clear terms", and that's a compliment I'm proud of.
+I also care about explaining the technology, so the people who rely on it understand it well enough to make their own decisions. When I write a scope of work, I name each phase for what it does for the business and describe it in a sentence written for the client. A colleague once described it as translating "complex technical systems into simple, clear terms", and I keep working at that.
 
 ### What I'm looking for
 
