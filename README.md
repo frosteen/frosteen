@@ -1,6 +1,6 @@
 <h1 align="center">Luis Daniel Pambid</h1>
 
-<p align="center">Forward Deployed Engineer | Software, Automation and AI</p>
+<p align="center">Forward Deployed Engineer | Software, Automation and AI | Discovery to Handover</p>
 
 <div align="center">
   <a href="https://linkedin.com/in/pambidluis" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" height="25" alt="LinkedIn" /></a>
@@ -13,13 +13,21 @@
 
 ### Hi, I'm Luis
 
-I'm a forward deployed engineer, and I love solving business problems. I work inside the business, next to the people who use the systems, and I try to make hard operational work easy with software, automation and AI.
+I'm a forward deployed engineer, and I love solving business problems. I work inside the business, next to the people who use the systems, and I start by talking with them to find the pain points and whatever is slowing their work down. Before I scope a fix I look at the bigger picture, because the request that comes in is often one small part of a larger problem. Then I try to make the hard operational work easy with software, automation and AI.
 
 I've spent six years building production software and automation. Since 2024 I've been a software and automation engineer for a US managed service provider, working from the Philippines on US Pacific hours, across 22 projects for 45 client organizations. There I built our automation platform on Azure, the applied LLM systems that run on it, and the AI-assisted development practice our engineering team now builds with.
 
 A lot of my work is inherited: systems someone else built, often undocumented, that have to stay up while I change them. I enjoy that part. I learn the system, keep shipping into it, and leave it documented and easy to deploy for whoever comes next. Before software I spent more than three years in enterprise networks and telecom cloud, which is where my automation habit started, and I founded and ran a small registered software studio in the Philippines.
 
 Most of what I build lives in private company and client repositories, so the public projects here are older personal and academic work. I'm always happy to walk through recent work on a call.
+
+### How I work
+
+I like to own the whole loop. After discovery I plan the architecture and choose the stack, build a prototype when an idea needs proving, develop it, take it to production, and hand it over with the documentation and training the next owner needs.
+
+AI does more of the building now, and I orchestrate AI agents to deliver what the customer needs. I keep the parts I believe should stay human: the critical thinking, the decisions and the direction, and checking the work before anything moves. In my lanes of a team tenant merge after an acquisition, read-only agents checked every change first, and I approved and ran each one myself.
+
+I also care about explaining the technology, so the people who rely on it understand it well enough to make their own decisions. When I write a scope of work, I name each phase for what it does for the business and describe it in a sentence written for the client. A colleague wrote that I translate "complex technical systems into simple, clear terms", and that's a compliment I'm proud of.
 
 ### What I'm looking for
 
